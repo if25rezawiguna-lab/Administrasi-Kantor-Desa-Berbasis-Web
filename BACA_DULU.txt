@@ -1,0 +1,25 @@
+CARA PASANG DI XAMPP
+
+1. Salin SELURUH folder "administrasi_desa" ke  C:\xampp\htdocs\
+   Hasilnya harus: C:\xampp\htdocs\administrasi_desa\index.php
+2. Buka XAMPP Control Panel, klik Start pada Apache dan MySQL.
+3. Buka  http://localhost/phpmyadmin
+   Klik tab Import, pilih file
+   C:\xampp\htdocs\administrasi_desa\database\administrasi_desa.sql
+   lalu klik Go. (Cukup sekali. Impor ulang akan MENGHAPUS data.)
+4. Buka  http://localhost/administrasi_desa/
+   Username: admin   Password: password
+
+File database\perintah_edit_hapus.sql TIDAK perlu diimpor.
+Itu hanya contoh perintah ubah/hapus untuk tab SQL di phpMyAdmin.
+
+KALAU ADA ERROR
+- Salin tulisan error di layar (atau screenshot), sebutkan juga halaman
+  dan tombol yang ditekan.
+- Kalau halaman kosong, buka C:\xampp\apache\logs\error.log
+  lalu salin baris paling bawah.
+- "Access denied for user root": isi DB_PASS di config\App.php
+- "Unknown database": langkah 3 belum dilakukan.
+- "Object not found" / 404: letak folder salah, cek langkah 1.
+- MySQL tidak bisa Start: biasanya port 3306 dipakai MySQL lain
+  (misalnya Laragon). Matikan dulu yang lain.
